@@ -1,9 +1,9 @@
-﻿using System; 
+﻿using System;
 
-public class Program 
-{ 
-    public static void Main(string[] args) 
-    { 
-        Menu.ExibirMenuPrincipal();
-    } 
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        Menu.Exibir();
+    }
 }

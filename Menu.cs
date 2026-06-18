@@ -1,7 +1,5 @@
-public class Menu
+public static class Menu
 {
-    public static object AtividadesCondicionais { get; private set; }
-
     public static void Exibir()
     {
         int opcao;
